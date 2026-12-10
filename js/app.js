@@ -164,8 +164,8 @@
     add({ type: 'intro', round: 3, key: 'intro-3', label: 'Runde 3: intro' });
     C.round3.pairs.forEach((p, i) => add({ type: 'r3', round: 3, i, key: `r3-${i}`, label: `R3 · Forsøg ${i + 1}: ${p.from} → ${p.to}` }));
     add({ type: 'r3summary', round: 3, key: 'r3summary', label: 'R3 · Resultat' });
-    add({ type: 'scores', after: 3, key: 'scores-3', label: 'Stilling før finalen' });
-    add({ type: 'finale', key: 'finale', label: 'Finale' });
+    add({ type: 'scores', after: 3, key: 'scores-3', label: 'Samlet stilling efter runde 3' });
+    add({ type: 'finale', key: 'finale', label: 'Samlet vinder' });
     return s;
   }
   const STEPS = buildSteps();
@@ -663,7 +663,7 @@
     // ===== STILLING =====
     scores(step) {
       const html = `
-        <h1 class="section-title">${step.after === 3 ? 'Stillingen før finalen' : `Stillingen efter runde ${step.after}`}</h1>
+        <h1 class="section-title">Stillingen efter runde ${step.after}</h1>
         <div class="terminal slim"><span class="prompt">&gt;</span> ${esc(fill(C.scoreboardTaunts[step.after - 1] || ''))}</div>
         ${scoreboardHtml()}`;
       return { html, mount: animateBars, action: next };
@@ -778,7 +778,7 @@
     let label = '';
     if (step.round && step.type !== 'scores') label = `Runde ${step.round} · ${C[`round${step.round}`].title}`;
     if (step.type === 'scores') label = 'Stillingen';
-    if (step.type === 'finale') label = 'Finale';
+    if (step.type === 'finale') label = 'Samlet vinder';
     $('#roundLabel').textContent = label;
     $('#aiName').textContent = C.aiName;
     $('#brandTitle').textContent = C.title;

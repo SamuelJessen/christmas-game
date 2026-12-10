@@ -29,7 +29,7 @@ window.CONTENT = {
   rules: [
     'Holdene kæmper mod hinanden og mod {ai}',
     'Runde 1: Rigtigt eller opdigtet. Kan I spotte AI\'ens hallucinationer?',
-    'Runde 2: Jobs AI ikke tager. Præcision med de bare hænder',
+    'Runde 2: Det AI ikke kan. Præcision med de bare hænder',
     'Runde 3: Wiki-speedrun. Fra kedelig til julet på rekordtid',
     'Placeringspoint: {points}. Plus bonuspoint undervejs',
     'Quizmasterens afgørelse er endelig, også når AI\'en protesterer',
@@ -109,7 +109,7 @@ window.CONTENT = {
 
   // ---------------------------------------------------------------
   round2: {
-    title: 'Jobs AI ikke tager',
+    title: 'Det AI ikke kan',
     subtitle: 'Præcision med de bare hænder',
     intro: [
       'Runde 1 analyseret. Konklusion: irrelevant.',

@@ -100,7 +100,7 @@ Pages opdaterer selv efter et minut eller to. Tryk `Cmd + Shift + R` i browseren
 | Runde | Indhold | Point |
 |---|---|---|
 | 1. Rigtigt eller opdigtet | 10 udsagn om jul. Nogle er sande, nogle er "hallucineret" | 1 pr. rigtigt svar, +1 bonus hvis holdet kan forklare, hvad der er opdigtet |
-| 2. Jobs AI ikke tager | Præcisionsopgaver (målebånd, mandler, skænk, snor, indre ur) | Placering på afvigelse (4/3/2/1 ved 4 hold), +1 inden for margenen |
+| 2. Det AI ikke kan | Præcisionsopgaver (målebånd, mandler, skænk, snor, indre ur) | Placering på afvigelse (4/3/2/1 ved 4 hold), +1 inden for margenen |
 | 3. Wiki-speedrun | Fra en kedelig Wikipedia-side til en julet, kun via links. 3 forsøg | Kun bedste tid tæller, placering 4/3/2/1 (færrest klik ved lige tid) |
 
 ### Styring
