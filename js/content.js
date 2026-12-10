@@ -44,7 +44,7 @@ window.CONTENT = {
       'SYSTEM: {ai} online.',
       'Jeg har læst hele internettet. To gange.',
       'Jeg ved alt om jul. Mennesker ved... noget.',
-      'Her er 10 fakta om julen. Nogle af dem har jeg måske... forbedret.',
+      'Her er 5 fakta om julen. Nogle af dem har jeg måske... forbedret.',
       'Kan I se forskel på sandhed og hallucination? Det kan jeg ikke.',
     ],
     rules: [
@@ -70,11 +70,6 @@ window.CONTENT = {
         explanation: 'Rigtigt. Astronauterne smuglede en mundharmonika og små bjælder med og spillede "Jingle Bells" i kredsløb.',
       },
       {
-        text: 'Rensdyrs øjne skifter farve fra gyldne om sommeren til blå om vinteren.',
-        answer: true,
-        explanation: 'Rigtigt. Laget bag nethinden ændrer sig, så de kan se bedre i det arktiske vintermørke.',
-      },
-      {
         text: 'Danske børn kan sende breve til julemanden på hans officielle postnummer: 9999 Nordpolen.',
         answer: false,
         explanation: 'Opdigtet. 9999 er ikke et dansk postnummer. Danske børn skriver traditionelt til julemanden i Nuuk, 3900 Grønland.',
@@ -83,26 +78,6 @@ window.CONTENT = {
         text: 'I Japan er det en udbredt juletradition at spise KFC juleaften.',
         answer: true,
         explanation: 'Rigtigt. En reklamekampagne i 1970\'erne ("Kentucky for Christmas") skabte en tradition, der stadig lever.',
-      },
-      {
-        text: 'Kirsebærsauce til risalamande blev opfundet af H.C. Andersen, som ikke kunne lide desserten uden.',
-        answer: false,
-        explanation: 'Opdigtet. Det er der intet belæg for. Risalamande blev først almindelig omkring år 1900, efter H.C. Andersens død i 1875.',
-      },
-      {
-        text: 'Julemærket blev opfundet af den danske postmand Einar Holbøll og udkom første gang i 1904.',
-        answer: true,
-        explanation: 'Rigtigt. Overskuddet skulle hjælpe syge børn, og idéen spredte sig til hele verden.',
-      },
-      {
-        text: 'I Danmark er det ved lov forbudt at fælde et juletræ efter den 20. december.',
-        answer: false,
-        explanation: 'Opdigtet. Der findes ingen sådan lov. Men det er stadig tyveri at fælde et træ i andres skov.',
-      },
-      {
-        text: 'Ordet "jul" stammer fra en romersk vinterfest ved navn "Julia Saturnalia".',
-        answer: false,
-        explanation: 'Opdigtet. "Jul" kommer af det oldnordiske "jól", en førkristen midvinterfest.',
       },
     ],
   },
@@ -144,18 +119,6 @@ window.CONTENT = {
         title: 'Skænkeren',
         instruction: 'Skænk præcis den viste mængde i glasset. Vi måler efter med et målebæger.',
         target: 25, unit: 'cl', margin: 1, decimals: 1,
-      },
-      {
-        icon: '✂️',
-        title: 'Snoren',
-        instruction: 'Klip et stykke snor på præcis den viste længde, uden målebånd.',
-        target: 50, unit: 'cm', margin: 2, decimals: 1,
-      },
-      {
-        icon: '⏱️',
-        title: 'Det indre ur',
-        instruction: 'Én fra holdet siger "start" og "stop", når der er gået præcis den viste tid. Ingen ure, og ingen tæller højt.',
-        target: 30, unit: 'sek', margin: 1, decimals: 1,
       },
     ],
   },
