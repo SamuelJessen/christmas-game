@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kampen mod AI · Julespillet</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;700;800;900&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div id="lights" aria-hidden="true"></div>
+
+  <header id="topbar">
+    <div class="brand"><span class="brand-tree">🎄</span> <span id="brandTitle">Kampen mod AI</span> <span id="roundLabel"></span></div>
+    <div class="ai-status"><span class="ai-eye"></span><span id="aiName">NISSE-9000</span><span class="ai-state"></span></div>
+  </header>
+
+  <main id="stage"></main>
+
+  <footer id="scorestrip"></footer>
+
+  <div id="navArrows">
+    <button id="prevBtn" title="Forrige (←)">◀</button>
+    <button id="nextBtn" title="Næste (→)">▶</button>
+  </div>
+  <div id="cornerBtns">
+    <button id="muteBtn" title="Lyd til/fra (M)">🔊</button>
+    <button id="qmBtn" title="Quizmaster-panel (Q)">⚙️</button>
+  </div>
+
+  <aside id="qmPanel" aria-hidden="true"></aside>
+  <div id="overlay" hidden></div>
+  <div id="confetti" aria-hidden="true"></div>
+
+  <script src="js/content.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
