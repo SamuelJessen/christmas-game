@@ -287,6 +287,7 @@ body.ai-offline .ai-state::before { content: 'OFFLINE'; }
 /* ---------- runde 2 ---------- */
 .task-head { display: flex; align-items: center; gap: 1.4rem; max-width: 70rem; }
 .task-icon { font-size: 5rem; filter: drop-shadow(0 0 1rem rgba(244, 201, 93, 0.4)); }
+.task-icon img { width: 1em; height: 1em; display: block; }
 .task-title { font-family: var(--f-title); font-size: 3.6rem; margin: 0; color: var(--gold-2); line-height: 1; }
 .task-instr { margin: 0.4rem 0 0; font-size: 1.3rem; line-height: 1.35; }
 

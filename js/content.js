@@ -109,7 +109,7 @@ window.CONTENT = {
         target: 73, unit: 'cm', margin: 3, decimals: 1,
       },
       {
-        icon: '🌰',
+        icon: '<img src="img/pebernod.svg" alt="Pebernød">',
         title: 'Pebernøddemesteren',
         instruction: 'Hæld præcis den viste mængde pebernødder op i skålen. Ingen vægt! Bagefter vejer vi.',
         target: 50, unit: 'g', margin: 5, decimals: 0,
