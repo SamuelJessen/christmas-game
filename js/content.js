@@ -112,7 +112,7 @@ window.CONTENT = {
         icon: '🌰',
         title: 'Pebernøddemesteren',
         instruction: 'Hæld præcis den viste mængde pebernødder op i skålen. Ingen vægt! Bagefter vejer vi.',
-        target: 100, unit: 'g', margin: 5, decimals: 0,
+        target: 50, unit: 'g', margin: 5, decimals: 0,
       },
       {
         icon: '🥛',
