@@ -6,7 +6,7 @@
  *    {points} → placeringspoint, fx "4/3/2/1" (afhænger af antal hold)
  *    {top}    → point til vinderen af en opgave, fx "4"
  *    {ai}     → AI'ens navn
- *    {target} → (kun runde 2) opgavens mål, fx "137 cm"
+ *    {target} → (kun runde 2) opgavens mål, fx "73 cm"
  * ================================================================
  */
 window.CONTENT = {
@@ -88,7 +88,7 @@ window.CONTENT = {
     subtitle: 'Præcision med de bare hænder',
     intro: [
       'Runde 1 analyseret. Konklusion: irrelevant.',
-      'Jeg kan beregne 1,37 meter med 15 decimalers præcision.',
+      'Jeg kan beregne 0,73 meter med 15 decimalers præcision.',
       'Jeg har bare ikke nogen hænder.',
       '...',
       'Det er en midlertidig hindring.',
@@ -106,7 +106,7 @@ window.CONTENT = {
         icon: '📏',
         title: 'Målebåndet',
         instruction: 'Rul målebåndet ud til præcis den viste længde uden at kigge på tallene. Quizmaster 2 aflæser.',
-        target: 137, unit: 'cm', margin: 3, decimals: 1,
+        target: 73, unit: 'cm', margin: 3, decimals: 1,
       },
       {
         icon: '🌰',
