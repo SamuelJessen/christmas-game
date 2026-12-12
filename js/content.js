@@ -114,12 +114,6 @@ window.CONTENT = {
         instruction: 'Hæld præcis den viste mængde pebernødder op i skålen. Ingen vægt! Bagefter vejer vi.',
         target: 50, unit: 'g', margin: 5, decimals: 0,
       },
-      {
-        icon: '🥛',
-        title: 'Skænkeren',
-        instruction: 'Skænk præcis den viste mængde i glasset. Vi måler efter med et målebæger.',
-        target: 25, unit: 'cl', margin: 1, decimals: 1,
-      },
     ],
   },
 
