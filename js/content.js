@@ -110,8 +110,8 @@ window.CONTENT = {
       },
       {
         icon: '🌰',
-        title: 'Mandelmesteren',
-        instruction: 'Hæld præcis den viste mængde mandler op i skålen. Ingen vægt! Bagefter vejer vi.',
+        title: 'Pebernøddemesteren',
+        instruction: 'Hæld præcis den viste mængde pebernødder op i skålen. Ingen vægt! Bagefter vejer vi.',
         target: 100, unit: 'g', margin: 5, decimals: 0,
       },
       {
